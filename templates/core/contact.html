@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% block title %}Contact — Third Places{% endblock %}
+{% block meta_description %}Get in touch with Third Places LLC to discuss custom booking and membership software for your club.{% endblock %}
+{% block nav_contact %}active{% endblock %}
+
+{% block content %}
+
+<!-- ── Page header ──────────────────────────────── -->
+<section class="page-header">
+  <div class="container" style="max-width: var(--max-w);">
+    <h1>Get in Touch</h1>
+    <p>No sales pitch. Just a conversation about whether we're a good fit for your club.</p>
+  </div>
+</section>
+
+
+<!-- ── Contact body ─────────────────────────────── -->
+<section class="section section-light">
+  <div class="container" style="max-width: var(--max-w);">
+    <div class="row g-5 align-items-start">
+
+      <!-- Left: blurb -->
+      <div class="col-lg-5 contact-blurb">
+        <h2 style="font-family: 'Raleway', sans-serif; font-weight: 700; font-size: 1.5rem; color: var(--green); margin-bottom: 1rem;">Let's Talk</h2>
+        <p style="color: var(--text); font-size: 1rem; line-height: 1.75; margin-bottom: 1.5rem;">
+          Tell us a little about your club and what you're looking for.
+          We'll get back to you within a couple of days — usually much sooner.
+          No commitment, no pressure.
+        </p>
+
+        <div class="contact-info-item">
+          <span style="font-size: 1.2rem;">⏱️</span>
+          <div>
+            <strong style="display: block; color: var(--text); font-size: 0.9rem;">Response Time</strong>
+            <span>Within 1–2 business days</span>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <span style="font-size: 1.2rem;">🤝</span>
+          <div>
+            <strong style="display: block; color: var(--text); font-size: 0.9rem;">What Happens Next</strong>
+            <span>We'll schedule a call to learn about your club — no commitment needed.</span>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <span style="font-size: 1.2rem;">🏔️</span>
+          <div>
+            <strong style="display: block; color: var(--text); font-size: 0.9rem;">Any Club Welcome</strong>
+            <span>Ski lodge, hunting cabin, social club — if it has members, we're interested.</span>
+          </div>
+        </div>
+
+        <div style="background: var(--surface); border-left: 4px solid var(--amber); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem; margin-top: 2rem;">
+          <p style="margin: 0; font-size: 0.92rem; color: var(--muted); font-style: italic;">
+            "We're a small club — can we afford this?" — Probably yes.
+            We work with clubs of all sizes and won't waste your time if we can't make the numbers work.
+          </p>
+        </div>
+      </div><!-- /col-lg-5 -->
+
+      <!-- Right: form -->
+      <div class="col-lg-7">
+        <div style="background: var(--surface); border-radius: var(--radius); padding: 2.5rem; box-shadow: 0 1px 6px rgba(0,0,0,0.08);">
+
+          {% if success %}
+          <div class="alert-success-tp" role="alert">
+            <strong>Thanks!</strong> We'll be in touch soon. We typically respond within 1–2 business days.
+          </div>
+          {% endif %}
+
+          <form method="post" novalidate>
+            {% csrf_token %}
+
+            <div class="row g-3">
+
+              <div class="col-sm-6">
+                <label for="{{ form.name.id_for_label }}" class="form-label">
+                  {{ form.name.label }} <span style="color: #dc3545;">*</span>
+                </label>
+                {{ form.name }}
+                {% if form.name.errors %}
+                <div class="invalid-feedback d-block" style="font-size: 0.85rem; color: #dc3545;">
+                  {% for error in form.name.errors %}{{ error }}{% endfor %}
+                </div>
+                {% endif %}
+              </div>
+
+              <div class="col-sm-6">
+                <label for="{{ form.email.id_for_label }}" class="form-label">
+                  {{ form.email.label }} <span style="color: #dc3545;">*</span>
+                </label>
+                {{ form.email }}
+                {% if form.email.errors %}
+                <div class="invalid-feedback d-block" style="font-size: 0.85rem; color: #dc3545;">
+                  {% for error in form.email.errors %}{{ error }}{% endfor %}
+                </div>
+                {% endif %}
+              </div>
+
+              <div class="col-12">
+                <label for="{{ form.club_name.id_for_label }}" class="form-label">
+                  {{ form.club_name.label }} <span style="color: #dc3545;">*</span>
+                </label>
+                {{ form.club_name }}
+                {% if form.club_name.errors %}
+                <div class="invalid-feedback d-block" style="font-size: 0.85rem; color: #dc3545;">
+                  {% for error in form.club_name.errors %}{{ error }}{% endfor %}
+                </div>
+                {% endif %}
+              </div>
+
+              <div class="col-12">
+                <label for="{{ form.message.id_for_label }}" class="form-label">
+                  {{ form.message.label }} <span style="color: #dc3545;">*</span>
+                </label>
+                {{ form.message }}
+                {% if form.message.errors %}
+                <div class="invalid-feedback d-block" style="font-size: 0.85rem; color: #dc3545;">
+                  {% for error in form.message.errors %}{{ error }}{% endfor %}
+                </div>
+                {% endif %}
+              </div>
+
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn-primary-tp w-100" style="padding: 0.75rem; font-size: 1rem;">
+                  Send Message
+                </button>
+              </div>
+
+            </div><!-- /row -->
+          </form>
+
+        </div>
+      </div><!-- /col-lg-7 -->
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+{% endblock %}

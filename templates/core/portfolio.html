@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% block title %}Portfolio — Third Places{% endblock %}
+{% block meta_description %}Case study: custom booking and membership management system built for Cascade Ski Club, Government Camp OR.{% endblock %}
+{% block nav_portfolio %}active{% endblock %}
+
+{% block content %}
+
+<!-- ── Page header ──────────────────────────────── -->
+<section class="case-study-header">
+  <div class="container" style="max-width: var(--max-w);">
+    <p style="color: var(--amber); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem;">Case Study</p>
+    <h1>Cascade Ski Club</h1>
+    <p>Government Camp, Oregon — Private member ski lodge, volunteer-run since 1937.</p>
+  </div>
+</section>
+
+
+<!-- ── Case study body ──────────────────────────── -->
+<section class="section section-light">
+  <div class="container" style="max-width: var(--max-w);">
+    <div class="row g-5">
+
+      <div class="col-lg-8">
+
+        <!-- About the club -->
+        <h2 class="section-title mb-3">About the Club</h2>
+        <p>
+          Cascade Ski Club is a private, invitation-only member ski lodge located at Government Camp on Mount Hood.
+          Volunteer-run with a tight-knit community of families and skiers, CSC coordinates hundreds of room-nights
+          each season across multiple bunk rooms and private spaces.
+        </p>
+        <p>
+          Before this project, booking coordination happened through a patchwork of email threads, spreadsheets,
+          and manual payments. Leadership needed a modern system that fit the club's culture — invitation-only,
+          family-centric, and priced fairly by membership tier.
+        </p>
+
+        <!-- What was built -->
+        <h2 class="section-title mt-5 mb-3">What Was Built</h2>
+        <p>
+          A fully custom booking and membership management system — member portal, admin tools,
+          financial reporting, and Stripe-backed payments. Every feature was designed around how
+          Cascade Ski Club actually operates, not how a hotel chain does.
+        </p>
+
+        <!-- Key custom features -->
+        <h2 class="section-title mt-5 mb-3">Key Custom Features</h2>
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          {% for feature in features %}
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0; margin-top: 0.05rem;">&#10003;</span>
+            <span style="color: var(--text); font-size: 0.97rem;">{{ feature }}</span>
+          </li>
+          {% empty %}
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Invitation-only registration with family onboarding in a single flow</span>
+          </li>
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Membership-type-based nightly pricing (different rates per tier)</span>
+          </li>
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>15-minute cart reservations to prevent double-booking</span>
+          </li>
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Internal wallet system with Stripe-backed funding and wallet-first refunds</span>
+          </li>
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Admin booking override tools: double-booking toggle, extended booking window</span>
+          </li>
+          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Fiscal-year financial dashboard with revenue breakdowns by membership and room type</span>
+          </li>
+          <li style="padding: 0.55rem 0; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
+            <span>Bed list calendar showing lodge occupancy by date</span>
+          </li>
+          {% endfor %}
+        </ul>
+
+        <!-- Demo CTA -->
+        <div class="demo-cta-box mt-5">
+          <h3>See It Live</h3>
+          <p style="color: var(--muted); margin-bottom: 1.5rem;">
+            The proof-of-concept is live and open for exploration. Walk through the member portal,
+            booking flow, and admin tools yourself.
+          </p>
+          <a href="https://csc-booking-test.3rdplaces.io" target="_blank" rel="noopener noreferrer"
+             class="btn-amber" style="font-size: 1.05rem; padding: 0.8rem 2.2rem;">
+            View Live Demo &#8599;
+          </a>
+          <p class="demo-note">Demo credentials available on request.</p>
+        </div>
+
+      </div><!-- /col-lg-8 -->
+
+      <!-- Sidebar -->
+      <div class="col-lg-4">
+        <div style="background: var(--surface); border-radius: var(--radius); padding: 1.75rem; box-shadow: 0 1px 4px rgba(0,0,0,0.07); position: sticky; top: 90px;">
+          <h4 style="font-family: 'Raleway', sans-serif; font-weight: 700; color: var(--green); font-size: 1rem; margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em;">Project Details</h4>
+          <dl style="font-size: 0.9rem;">
+            <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Client</dt>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">Cascade Ski Club</dd>
+            <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Location</dt>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">Government Camp, OR</dd>
+            <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Type</dt>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">Private ski lodge, invitation-only</dd>
+            <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">System</dt>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">Full booking + membership platform</dd>
+            <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Status</dt>
+            <dd style="margin-bottom: 0;">
+              <span style="background: #d4edda; color: #155724; border-radius: 4px; padding: 0.2rem 0.6rem; font-size: 0.82rem; font-weight: 600;">Live</span>
+            </dd>
+          </dl>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+
+<!-- ── Screenshots ───────────────────────────────── -->
+<section class="section section-white">
+  <div class="container" style="max-width: var(--max-w);">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Platform Screenshots</h2>
+      <p class="section-subtitle">A look at key interfaces from the live system.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="placeholder-screenshot">
+          <span>Member Dashboard</span>
+        </div>
+        <p class="screenshot-caption">Member portal home — upcoming bookings, wallet balance, notifications</p>
+      </div>
+      <div class="col-md-4">
+        <div class="placeholder-screenshot">
+          <span>Booking Flow</span>
+        </div>
+        <p class="screenshot-caption">Date selection, room assignment, and cart checkout with wallet/card payment</p>
+      </div>
+      <div class="col-md-4">
+        <div class="placeholder-screenshot">
+          <span>Admin Tools</span>
+        </div>
+        <p class="screenshot-caption">Admin booking management, financial dashboard, and system configuration</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── CTA ───────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container" style="max-width: var(--max-w);">
+    <h2>Want something like this for your club?</h2>
+    <p>Every system we build is custom. Let's talk about what yours needs.</p>
+    <a href="{% url 'core:contact' %}" class="btn-amber" style="font-size: 1.05rem; padding: 0.75rem 2rem;">
+      Get in Touch
+    </a>
+  </div>
+</section>
+
+{% endblock %}

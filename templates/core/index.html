@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% block title %}Third Places — Software Built for Communities{% endblock %}
+{% block nav_home %}active{% endblock %}
+
+{% block content %}
+
+<!-- ── Hero ─────────────────────────────────────── -->
+<section class="hero">
+  <div class="container" style="max-width: var(--max-w);">
+    <h1>Software Built for Communities,<br>Not Corporations</h1>
+    <p class="lead">
+      Third Places builds custom booking and membership management systems for private clubs —
+      tailored exactly to how your club works.
+    </p>
+    <div class="hero-btns">
+      <a href="{% url 'core:contact' %}" class="btn-amber">Get in Touch</a>
+      <a href="{% url 'core:portfolio' %}" class="btn-outline-white">See Our Work</a>
+    </div>
+  </div>
+
+  <!-- Mountain silhouette SVG -->
+  <svg class="mountain-svg" viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+    <!-- back range -->
+    <polygon points="0,120 180,40 320,80 500,20 680,70 820,15 960,55 1100,25 1260,65 1440,30 1440,120" fill="#223a30" />
+    <!-- front range -->
+    <polygon points="0,120 120,75 280,95 420,50 580,85 720,38 880,78 1020,52 1180,88 1320,58 1440,80 1440,120" fill="#1a2e25" />
+  </svg>
+</section>
+
+
+<!-- ── Problem section ──────────────────────────── -->
+<section class="section section-light">
+  <div class="container" style="max-width: var(--max-w);">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Why Generic Software Falls Short</h2>
+      <p class="section-subtitle">Private member clubs aren't hotels. Off-the-shelf tools treat them like they are.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4 text-center problem-item">
+        <span class="problem-icon">🏗️</span>
+        <h4>Generic software doesn't fit club culture</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">
+          Off-the-shelf systems are built for hotels, not members. Every workaround erodes the experience your club deserves.
+        </p>
+      </div>
+      <div class="col-md-4 text-center problem-item">
+        <span class="problem-icon">💸</span>
+        <h4>Large vendors overcharge small clubs</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">
+          Enterprise pricing for features you'll never use. Your dues shouldn't be subsidizing software built for resort chains.
+        </p>
+      </div>
+      <div class="col-md-4 text-center problem-item">
+        <span class="problem-icon">📞</span>
+        <h4>No personal support</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">
+          Ticket queues instead of someone who picks up the phone. We're built different — you'll always reach a real person.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Feature pillars ───────────────────────────── -->
+<section class="section section-white">
+  <div class="container" style="max-width: var(--max-w);">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Everything Your Club Needs</h2>
+      <p class="section-subtitle">A complete platform built around how member clubs actually operate.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card">
+          <span class="feature-icon">👥</span>
+          <h4>Member &amp; Family Management</h4>
+          <p>Invitation-only registration, family profiles, and guest management — all under one account.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card">
+          <span class="feature-icon">🛏️</span>
+          <h4>Room Booking &amp; Payments</h4>
+          <p>Real-time availability, cart checkout, Stripe integration, and internal wallet credits.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card">
+          <span class="feature-icon">📋</span>
+          <h4>Annual Subscriptions</h4>
+          <p>Membership tiers, invoicing, auto-renew, and fiscal year reporting built in from day one.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card">
+          <span class="feature-icon">📊</span>
+          <h4>Admin &amp; Financial Tools</h4>
+          <p>Booking admin tools, financial dashboards, and a configurable notification system.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="{% url 'core:platform' %}" class="btn-primary-tp">See the Full Platform</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── Mission strip ─────────────────────────────── -->
+<section class="mission-strip">
+  <div class="container" style="max-width: var(--max-w);">
+    <blockquote>
+      "Third places are where community lives — between home and work, neighbors become friends.
+      We build the software that keeps these places thriving."
+    </blockquote>
+    <p class="attribution">— inspired by Ray Oldenburg, <em>The Great Good Place</em></p>
+  </div>
+</section>
+
+
+<!-- ── Bottom CTA ────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container" style="max-width: var(--max-w);">
+    <h2>Ready to modernize your club?</h2>
+    <p>No sales pitch — just a conversation about whether we're a good fit.</p>
+    <a href="{% url 'core:contact' %}" class="btn-amber" style="font-size: 1.05rem; padding: 0.75rem 2rem;">
+      Contact Us
+    </a>
+  </div>
+</section>
+
+{% endblock %}

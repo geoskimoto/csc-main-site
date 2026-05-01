@@ -1,0 +1,269 @@
+{% extends "base.html" %}
+{% block title %}Platform — Third Places{% endblock %}
+{% block meta_description %}Full feature breakdown of the Third Places booking and membership management platform for private member clubs.{% endblock %}
+{% block nav_platform %}active{% endblock %}
+
+{% block content %}
+
+<!-- ── Page header ──────────────────────────────── -->
+<section class="page-header">
+  <div class="container" style="max-width: var(--max-w);">
+    <h1>The Platform</h1>
+    <p>Every feature purpose-built for private member clubs. No bloat, no compromises.</p>
+  </div>
+</section>
+
+
+<!-- ── Features ─────────────────────────────────── -->
+<section class="section section-light">
+  <div class="container" style="max-width: var(--max-w);">
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🔐</span>
+            <h3 class="feat-name">Invitation-Only Registration</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            No open signups. Admins control exactly who joins — new members receive a unique invitation link.
+            Supports full family registration in a single guided flow, keeping onboarding smooth without creating multiple separate accounts.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">👨‍👩‍👧‍👦</span>
+            <h3 class="feat-name">Family Profiles</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Primary member, spouse, and children all live under one account. Children don't need separate logins —
+            bookings, subscriptions, and invoices are managed at the family level. Guest management is included for non-member visitors.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🛏️</span>
+            <h3 class="feat-name">Room &amp; Bunk Booking</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Real-time availability search by date range with per-occupant room assignment.
+            A 15-minute cart hold prevents double-booking without requiring members to rush through checkout.
+            Supports multiple room types, bunk configurations, and lodge-specific layouts.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🏷️</span>
+            <h3 class="feat-name">Membership-Based Pricing</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Nightly rates vary by membership tier, not just room type — because your club's pricing rules are yours.
+            Configure different rates for full members, associate members, or any custom tier.
+            Pricing logic is built in, not bolted on.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">💳</span>
+            <h3 class="feat-name">Stripe Payment Integration</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Card payments, internal wallet credits, or split payments — members choose at checkout.
+            Fully PCI compliant: no card data is ever stored locally.
+            Stripe handles all sensitive payment processing while we handle the club-specific logic around it.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">💰</span>
+            <h3 class="feat-name">Member Wallet System</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Internal credit system integrated with every transaction.
+            Refunds go to wallet first rather than triggering Stripe reversals — faster for members, simpler for admins.
+            Members can add funds directly via Stripe at any time.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">📋</span>
+            <h3 class="feat-name">Annual Membership Subscriptions</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Fiscal year billing cycle with multiple membership tiers and proration support.
+            Family dependent subscriptions are handled automatically.
+            Renewals, upgrades, and lapsed member management are all built in.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">📄</span>
+            <h3 class="feat-name">Invoicing System</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Unified invoices covering both bookings and subscriptions — one document, not two.
+            PDF export and email delivery are built in.
+            Members can view their full invoice history from their dashboard.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🔧</span>
+            <h3 class="feat-name">Admin Booking Tools</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Book on behalf of any member, apply price overrides, or create complimentary bookings.
+            Admins can extend cart reservation time and temporarily toggle double-booking restrictions
+            for special situations — without touching code.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">📊</span>
+            <h3 class="feat-name">Financial Dashboard</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Fiscal year revenue reporting with breakdowns by membership type, room type, and date range.
+            CSV export for treasurer reports.
+            Designed to answer the questions club leadership actually asks, not generic accounting metrics.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🔔</span>
+            <h3 class="feat-name">Notification System</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            In-app and email notifications for booking confirmations, payment receipts, and membership renewals.
+            Admin-configurable templates — no code changes needed to update messaging.
+            Banner alerts for lodge closures, maintenance, or critical announcements.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">🛠️</span>
+            <h3 class="feat-name">Maintenance Reporting</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Members submit lodge maintenance issues directly through the portal.
+            Staff tracks each report through acknowledgment, in-progress, and resolved states.
+            Keeps communication organized without relying on email threads.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-feature">
+      <div class="row align-items-start g-3">
+        <div class="col-lg-4">
+          <div class="feat-label">
+            <span class="feat-emoji">⚙️</span>
+            <h3 class="feat-name">Configurable System Settings</h3>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="feat-desc">
+            Toggle features, adjust booking windows, update pricing rules, and modify notification templates
+            directly from the admin dashboard — no code deployment needed.
+            Your club's configuration belongs to your club.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ── CTA ───────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container" style="max-width: var(--max-w);">
+    <h2>Want to see it in action?</h2>
+    <p>Check out our live proof-of-concept or get in touch to talk about your club's needs.</p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <a href="{% url 'core:portfolio' %}" class="btn-outline-white">View Portfolio</a>
+      <a href="{% url 'core:contact' %}" class="btn-amber">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
