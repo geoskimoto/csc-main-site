@@ -7,14 +7,11 @@
 <!-- ── Hero ─────────────────────────────────────── -->
 <section class="hero">
   <div class="container" style="max-width: var(--max-w);">
-    <h1>Software Built for Communities,<br>Not Corporations</h1>
-    <p class="lead">
-      Third Places builds custom booking and membership management systems for private clubs —
-      tailored exactly to how your club works.
-    </p>
+    <h1>{{ home.hero_headline }}</h1>
+    <p class="lead">{{ home.hero_subtext }}</p>
     <div class="hero-btns">
-      <a href="{% url 'core:contact' %}" class="btn-amber">Get in Touch</a>
-      <a href="{% url 'core:portfolio' %}" class="btn-outline-white">See Our Work</a>
+      <a href="{% url 'core:contact' %}" class="btn-amber">{{ home.hero_btn_primary }}</a>
+      <a href="{% url 'core:portfolio' %}" class="btn-outline-white">{{ home.hero_btn_secondary }}</a>
     </div>
   </div>
 
@@ -32,31 +29,25 @@
 <section class="section section-light">
   <div class="container" style="max-width: var(--max-w);">
     <div class="text-center mb-5">
-      <h2 class="section-title">Why Generic Software Falls Short</h2>
-      <p class="section-subtitle">Private member clubs aren't hotels. Off-the-shelf tools treat them like they are.</p>
+      <h2 class="section-title">{{ home.problem_title }}</h2>
+      <p class="section-subtitle">{{ home.problem_subtitle }}</p>
     </div>
 
     <div class="row g-4">
       <div class="col-md-4 text-center problem-item">
-        <span class="problem-icon">🏗️</span>
-        <h4>Generic software doesn't fit club culture</h4>
-        <p style="color: var(--muted); font-size: 0.95rem;">
-          Off-the-shelf systems are built for hotels, not members. Every workaround erodes the experience your club deserves.
-        </p>
+        <span class="problem-icon">{{ home.problem_1_icon }}</span>
+        <h4>{{ home.problem_1_title }}</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">{{ home.problem_1_text }}</p>
       </div>
       <div class="col-md-4 text-center problem-item">
-        <span class="problem-icon">💸</span>
-        <h4>Large vendors overcharge small clubs</h4>
-        <p style="color: var(--muted); font-size: 0.95rem;">
-          Enterprise pricing for features you'll never use. Your dues shouldn't be subsidizing software built for resort chains.
-        </p>
+        <span class="problem-icon">{{ home.problem_2_icon }}</span>
+        <h4>{{ home.problem_2_title }}</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">{{ home.problem_2_text }}</p>
       </div>
       <div class="col-md-4 text-center problem-item">
-        <span class="problem-icon">📞</span>
-        <h4>No personal support</h4>
-        <p style="color: var(--muted); font-size: 0.95rem;">
-          Ticket queues instead of someone who picks up the phone. We're built different — you'll always reach a real person.
-        </p>
+        <span class="problem-icon">{{ home.problem_3_icon }}</span>
+        <h4>{{ home.problem_3_title }}</h4>
+        <p style="color: var(--muted); font-size: 0.95rem;">{{ home.problem_3_text }}</p>
       </div>
     </div>
   </div>
@@ -67,37 +58,37 @@
 <section class="section section-white">
   <div class="container" style="max-width: var(--max-w);">
     <div class="text-center mb-5">
-      <h2 class="section-title">Everything Your Club Needs</h2>
-      <p class="section-subtitle">A complete platform built around how member clubs actually operate.</p>
+      <h2 class="section-title">{{ home.feature_title }}</h2>
+      <p class="section-subtitle">{{ home.feature_subtitle }}</p>
     </div>
 
     <div class="row g-4">
       <div class="col-md-6 col-lg-3">
         <div class="feature-card">
-          <span class="feature-icon">👥</span>
-          <h4>Member &amp; Family Management</h4>
-          <p>Invitation-only registration, family profiles, and guest management — all under one account.</p>
+          <span class="feature-icon">{{ home.feature_1_icon }}</span>
+          <h4>{{ home.feature_1_title }}</h4>
+          <p>{{ home.feature_1_text }}</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-3">
         <div class="feature-card">
-          <span class="feature-icon">🛏️</span>
-          <h4>Room Booking &amp; Payments</h4>
-          <p>Real-time availability, cart checkout, Stripe integration, and internal wallet credits.</p>
+          <span class="feature-icon">{{ home.feature_2_icon }}</span>
+          <h4>{{ home.feature_2_title }}</h4>
+          <p>{{ home.feature_2_text }}</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-3">
         <div class="feature-card">
-          <span class="feature-icon">📋</span>
-          <h4>Annual Subscriptions</h4>
-          <p>Membership tiers, invoicing, auto-renew, and fiscal year reporting built in from day one.</p>
+          <span class="feature-icon">{{ home.feature_3_icon }}</span>
+          <h4>{{ home.feature_3_title }}</h4>
+          <p>{{ home.feature_3_text }}</p>
         </div>
       </div>
       <div class="col-md-6 col-lg-3">
         <div class="feature-card">
-          <span class="feature-icon">📊</span>
-          <h4>Admin &amp; Financial Tools</h4>
-          <p>Booking admin tools, financial dashboards, and a configurable notification system.</p>
+          <span class="feature-icon">{{ home.feature_4_icon }}</span>
+          <h4>{{ home.feature_4_title }}</h4>
+          <p>{{ home.feature_4_text }}</p>
         </div>
       </div>
     </div>
@@ -112,11 +103,8 @@
 <!-- ── Mission strip ─────────────────────────────── -->
 <section class="mission-strip">
   <div class="container" style="max-width: var(--max-w);">
-    <blockquote>
-      "Third places are where community lives — between home and work, neighbors become friends.
-      We build the software that keeps these places thriving."
-    </blockquote>
-    <p class="attribution">— inspired by Ray Oldenburg, <em>The Great Good Place</em></p>
+    <blockquote>"{{ home.mission_quote }}"</blockquote>
+    <p class="attribution">{{ home.mission_attribution }}</p>
   </div>
 </section>
 
@@ -124,10 +112,10 @@
 <!-- ── Bottom CTA ────────────────────────────────── -->
 <section class="cta-section">
   <div class="container" style="max-width: var(--max-w);">
-    <h2>Ready to modernize your club?</h2>
-    <p>No sales pitch — just a conversation about whether we're a good fit.</p>
+    <h2>{{ home.cta_headline }}</h2>
+    <p>{{ home.cta_subtext }}</p>
     <a href="{% url 'core:contact' %}" class="btn-amber" style="font-size: 1.05rem; padding: 0.75rem 2rem;">
-      Contact Us
+      {{ home.cta_btn }}
     </a>
   </div>
 </section>

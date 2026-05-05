@@ -8,9 +8,9 @@
 <!-- ── Page header ──────────────────────────────── -->
 <section class="case-study-header">
   <div class="container" style="max-width: var(--max-w);">
-    <p style="color: var(--amber); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem;">Case Study</p>
-    <h1>Cascade Ski Club</h1>
-    <p>Government Camp, Oregon — Private member ski lodge, volunteer-run since 1937.</p>
+    <p style="color: var(--amber); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem;">{{ portfolio_page.page_header_label }}</p>
+    <h1>{{ portfolio_page.page_header_title }}</h1>
+    <p>{{ portfolio_page.page_header_subtitle }}</p>
   </div>
 </section>
 
@@ -23,78 +23,33 @@
       <div class="col-lg-8">
 
         <!-- About the club -->
-        <h2 class="section-title mb-3">About the Club</h2>
-        <p>
-          Cascade Ski Club is a private, invitation-only member ski lodge located at Government Camp on Mount Hood.
-          Volunteer-run with a tight-knit community of families and skiers, CSC coordinates hundreds of room-nights
-          each season across multiple bunk rooms and private spaces.
-        </p>
-        <p>
-          Before this project, booking coordination happened through a patchwork of email threads, spreadsheets,
-          and manual payments. Leadership needed a modern system that fit the club's culture — invitation-only,
-          family-centric, and priced fairly by membership tier.
-        </p>
+        <h2 class="section-title mb-3">{{ portfolio_page.about_title }}</h2>
+        {{ portfolio_page.about_body|linebreaks }}
 
         <!-- What was built -->
-        <h2 class="section-title mt-5 mb-3">What Was Built</h2>
-        <p>
-          A fully custom booking and membership management system — member portal, admin tools,
-          financial reporting, and Stripe-backed payments. Every feature was designed around how
-          Cascade Ski Club actually operates, not how a hotel chain does.
-        </p>
+        <h2 class="section-title mt-5 mb-3">{{ portfolio_page.what_built_title }}</h2>
+        {{ portfolio_page.what_built_body|linebreaks }}
 
         <!-- Key custom features -->
-        <h2 class="section-title mt-5 mb-3">Key Custom Features</h2>
+        <h2 class="section-title mt-5 mb-3">{{ portfolio_page.key_features_title }}</h2>
         <ul style="list-style: none; padding: 0; margin: 0;">
-          {% for feature in features %}
+          {% for feature in portfolio_page.features.all %}
           <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
             <span style="color: var(--amber); font-weight: 700; flex-shrink: 0; margin-top: 0.05rem;">&#10003;</span>
-            <span style="color: var(--text); font-size: 0.97rem;">{{ feature }}</span>
-          </li>
-          {% empty %}
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Invitation-only registration with family onboarding in a single flow</span>
-          </li>
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Membership-type-based nightly pricing (different rates per tier)</span>
-          </li>
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>15-minute cart reservations to prevent double-booking</span>
-          </li>
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Internal wallet system with Stripe-backed funding and wallet-first refunds</span>
-          </li>
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Admin booking override tools: double-booking toggle, extended booking window</span>
-          </li>
-          <li style="padding: 0.55rem 0; border-bottom: 1px solid #e8e3dc; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Fiscal-year financial dashboard with revenue breakdowns by membership and room type</span>
-          </li>
-          <li style="padding: 0.55rem 0; display: flex; gap: 0.75rem; align-items: flex-start;">
-            <span style="color: var(--amber); font-weight: 700; flex-shrink: 0;">&#10003;</span>
-            <span>Bed list calendar showing lodge occupancy by date</span>
+            <span style="color: var(--text); font-size: 0.97rem;">{{ feature.text }}</span>
           </li>
           {% endfor %}
         </ul>
 
         <!-- Demo CTA -->
         <div class="demo-cta-box mt-5">
-          <h3>See It Live</h3>
-          <p style="color: var(--muted); margin-bottom: 1.5rem;">
-            The proof-of-concept is live and open for exploration. Walk through the member portal,
-            booking flow, and admin tools yourself.
-          </p>
-          <a href="https://csc-booking-test.3rdplaces.io" target="_blank" rel="noopener noreferrer"
+          <h3>{{ portfolio_page.demo_cta_headline }}</h3>
+          <p style="color: var(--muted); margin-bottom: 1.5rem;">{{ portfolio_page.demo_cta_subtext }}</p>
+          <a href="{{ portfolio_page.demo_url }}" target="_blank" rel="noopener noreferrer"
              class="btn-amber" style="font-size: 1.05rem; padding: 0.8rem 2.2rem;">
-            View Live Demo &#8599;
+            {{ portfolio_page.demo_btn }} &#8599;
           </a>
-          <p class="demo-note">Demo credentials available on request.</p>
+          <p class="demo-note">{{ portfolio_page.demo_note }}</p>
         </div>
 
       </div><!-- /col-lg-8 -->
@@ -105,16 +60,16 @@
           <h4 style="font-family: 'Raleway', sans-serif; font-weight: 700; color: var(--green); font-size: 1rem; margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em;">Project Details</h4>
           <dl style="font-size: 0.9rem;">
             <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Client</dt>
-            <dd style="color: var(--text); margin-bottom: 0.85rem;">Cascade Ski Club</dd>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">{{ portfolio_page.sidebar_client }}</dd>
             <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Location</dt>
-            <dd style="color: var(--text); margin-bottom: 0.85rem;">Government Camp, OR</dd>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">{{ portfolio_page.sidebar_location }}</dd>
             <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Type</dt>
-            <dd style="color: var(--text); margin-bottom: 0.85rem;">Private ski lodge, invitation-only</dd>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">{{ portfolio_page.sidebar_club_type }}</dd>
             <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">System</dt>
-            <dd style="color: var(--text); margin-bottom: 0.85rem;">Full booking + membership platform</dd>
+            <dd style="color: var(--text); margin-bottom: 0.85rem;">{{ portfolio_page.sidebar_system }}</dd>
             <dt style="color: var(--muted); font-weight: 500; margin-bottom: 0.15rem;">Status</dt>
             <dd style="margin-bottom: 0;">
-              <span style="background: #d4edda; color: #155724; border-radius: 4px; padding: 0.2rem 0.6rem; font-size: 0.82rem; font-weight: 600;">Live</span>
+              <span style="background: #d4edda; color: #155724; border-radius: 4px; padding: 0.2rem 0.6rem; font-size: 0.82rem; font-weight: 600;">{{ portfolio_page.sidebar_status }}</span>
             </dd>
           </dl>
         </div>
@@ -129,8 +84,8 @@
 <section class="section section-white">
   <div class="container" style="max-width: var(--max-w);">
     <div class="text-center mb-5">
-      <h2 class="section-title">Platform Screenshots</h2>
-      <p class="section-subtitle">A look at key interfaces from the live system.</p>
+      <h2 class="section-title">{{ portfolio_page.screenshots_title }}</h2>
+      <p class="section-subtitle">{{ portfolio_page.screenshots_subtitle }}</p>
     </div>
 
     <div class="row g-4">
@@ -160,10 +115,10 @@
 <!-- ── CTA ───────────────────────────────────────── -->
 <section class="cta-section">
   <div class="container" style="max-width: var(--max-w);">
-    <h2>Want something like this for your club?</h2>
-    <p>Every system we build is custom. Let's talk about what yours needs.</p>
+    <h2>{{ portfolio_page.cta_headline }}</h2>
+    <p>{{ portfolio_page.cta_subtext }}</p>
     <a href="{% url 'core:contact' %}" class="btn-amber" style="font-size: 1.05rem; padding: 0.75rem 2rem;">
-      Get in Touch
+      {{ portfolio_page.cta_btn }}
     </a>
   </div>
 </section>
